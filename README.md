@@ -52,6 +52,10 @@ Each skill is a folder containing:
 - `assets/` (optional) - templates, schemas, lookup data
 
 
+### Install via NPX
+
+- `npx skills add forcedotcom/afv-library` - Installs Skills
+
 ## 🤝 Contributing
 
 See [Contributing](./CONTRIBUTING.md) for complete details.
